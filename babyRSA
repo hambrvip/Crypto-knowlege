@@ -1,0 +1,19 @@
+c=pow(m,e,n)
+#n的欧拉函数是ol(n)
+(mod n):c^d=m^(e*d)=m^((ol(n))+1)=m
+
+ol(n)
+n=p1^r1*p2^r2*...*pk^rk
+与n不互素的序列是[1,p1,2*p1,...,(n/p1)*p1];[1,p2,2*p2,...,(n/p2)*p2];...;[1,pk,2*pk,...,(n/pk)*pk];
+n*(1-1/pi)
+可以发现所有的数是均匀分布的。
+共有n*(1-1/p1)*(1-1/p2)*...*(1-1/pk)个。
+
+(mod n):m^ol(n)=1
+取a1,a2,a3,...,aol(n)  (gcd(ai,n)=1)
+设f(x)=m*x (mod n)
+f(x)与x一一对应，核心:gcd(n,m)=1
+(mod n):a1*a2*a3*...*aol(n)=(m*a1)*(m*a2)*...*(m*aol(n))
+#ai=m*aj,一一对应
+(mod n):m^ol(n)=1
+
